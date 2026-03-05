@@ -1,0 +1,11 @@
+Machineeks Greeter {
+  Maken(name) {
+    Mesa.name = name;
+  }
+  say() {
+    Gos `Hello, ${Mesa.name}!`;
+  }
+}
+
+Yousa g = Maken Greeter("Jar Jar");
+console.log(g.say());

@@ -1,0 +1,21 @@
+{
+  "name": "jarjarscript",
+  "version": "0.1.0",
+  "description": "JarJarScript language implementation",
+  "type": "module",
+  "main": "src/cli/index.js",
+  "bin": {
+    "jarjar": "src/cli/index.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "build": "node src/cli/index.js build",
+    "run": "node src/cli/index.js run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

@@ -1,0 +1,9 @@
+Dat greet = Maken(name) {
+  Wesa (name === NoKnow) {
+    Gos "Yousa nobody!";
+  }
+  Gos `Hello, ${name}!`;
+};
+
+Yousa result = greet("Anakin");
+console.log(result);
